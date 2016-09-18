@@ -1,4 +1,4 @@
-# Consumer Computer Prehipherals
+# Consumer Computer Peripherals
 
 _Format as follows:_
 
