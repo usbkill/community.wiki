@@ -11,3 +11,6 @@ _Format as follows:_
 
 * TP-Link, TL-MR3040, 2016: Vulnerable  
   System immediately disabled. 
+
+* EPSON, EB-520 Projector: Vulnerable  
+  Device immediately disabled.
