@@ -7,3 +7,14 @@ _Format as follows:_
   Extra information
 
 # Testing Results 
+* EPSON, EB-520 Projector: Vulnerable  
+  Device immediately disabled
+
+* Panasonic, SC-PM250GN-S Stero System: Vulnerable  
+  Device immediately disabled
+
+* Alpine, CDE-152IPX Head Unit: Vulnerable  
+  Device immediately disabled
+
+* Kenwood, KDC Tuner Head Unit: Vulnerable  
+  Device immediately disabled
