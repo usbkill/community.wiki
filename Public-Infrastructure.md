@@ -10,3 +10,5 @@ _Format as follows:_
   Extra information
 
 # Testing Results 
+* WMF, 1500S Coffee Machine: Vulnerable  
+  Display output disabled
