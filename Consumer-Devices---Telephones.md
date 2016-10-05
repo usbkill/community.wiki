@@ -16,3 +16,5 @@ _Format as follows:_
   Device immediately disabled.
 
 * Apple, iPhone 7/7+: Not vulnerable Systems not vulnerable. USB Killer unable to discharge. Only lightning port is broken.
+
+* Samsung, Galaxy Note 7: Not vulnerable Systems not vulnerable. USB Killer unable to discharge.
