@@ -18,3 +18,7 @@ _Format as follows:_
 
 * Kenwood, KDC Tuner Head Unit: Vulnerable  
   Device immediately disabled
+
+* Audi, MMI (Multi Media Interface): Vulnerable  
+  Device immediately disabled
+ 
