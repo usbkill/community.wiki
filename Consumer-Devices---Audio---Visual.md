@@ -21,4 +21,7 @@ _Format as follows:_
 
 * Audi, MMI (Multi Media Interface): Vulnerable  
   Device immediately disabled
+
+* Samsung, Smart TV Unknow model: Half-Vulnerable 
+  Screen black, sound working
  
