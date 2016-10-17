@@ -24,4 +24,7 @@ _Format as follows:_
 
 * Samsung, Smart TV Unknow model: Half-Vulnerable
   Screen black, sound working
+
+* Sony Playstation 4, PS4: Half-Vulnerable
+  Console is working but USB ports are disabled.
  
