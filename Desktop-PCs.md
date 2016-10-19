@@ -12,4 +12,5 @@ _Format as follows:_
 * MSI, GAMING Z170, Z97 & Z87 series Motherboards: Not vulnerable
   Systems not vulnerable. USB Killer unable to discharge
 
-* MSI, Z87-GD65 GAMING, 2016/10/18: motherboard dead (can not restart) after test
+* MSI, Z87-GD65 GAMING, 2016/10/18: Vulnerable
+Device immediately disabled, motherboard can not restart after test
