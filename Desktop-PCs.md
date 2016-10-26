@@ -18,5 +18,5 @@ Device immediately disabled, motherboard can not restart after test
 * Lenovo, ThinkCentre, M93z: Vulnerable
   Device immediately disabled, will not restart after test
 
-*Dell, Optiplex, 990: Not vulnerable
+* Dell, Optiplex, 990: Not vulnerable
  Systems not vulnerable. USB Killer unable to discharge
