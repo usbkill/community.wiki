@@ -17,6 +17,3 @@ _Format as follows:_
 
 * Lenovo, ThinkCentre, M93z: Vulnerable.
   Device immediately disabled, will not restart after test.
-
-* Dell, Optiplex, 990: Not vulnerable.
- Systems not vulnerable. USB Killer unable to discharge.
