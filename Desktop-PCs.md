@@ -14,3 +14,6 @@ _Format as follows:_
 
 * MSI, Z87-GD65 GAMING, 2016/10/18: Vulnerable. 
 Device immediately disabled, motherboard can not restart after test
+
+* Lenovo, ThinkCentre, M93z: Vulnerable
+  Device immediately disabled, will not restart after test
