@@ -20,6 +20,9 @@ _Format as follows:_
 * Kenwood, KDC Tuner Head Unit: Vulnerable  
   Device immediately disabled
 
+* Microsoft, Xbox One: Vulnerable   
+  Device immediately disabled
+
 * Microsoft, Xbox One S: Vulnerable
   Device immediately disabled; ports continue to deliver power, causing USB killer to repeatedly charge/discharge
 
