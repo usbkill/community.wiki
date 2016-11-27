@@ -13,13 +13,13 @@ _Format as follows:_
 
 * Apple, iPhone 4: Not vulnerable
 
-* Apple, iPhone 7/7+: Not vulnerable
+* Apple, iPhone 7/7+: Not vulnerable   
   Systems not vulnerable. USB Killer unable to discharge. Only lightning port is broken.
 
 * Blackberry, Q90: Vulnerable  
   Device immediately disabled.
 
-* Google, Pixel: Vulnerable
+* Google, Pixel: Vulnerable   
   Device immediately disabled.
 
 * HTC, One, 2013: Vulnerable  
@@ -28,7 +28,8 @@ _Format as follows:_
 * Samsung, Galaxy S7 (edge): Not vulnerable  
   USB port disabled, cant connect to computer and very slow charging.
 
-* Samsung, Galaxy Note 7: Not vulnerable Systems not vulnerable. USB Killer unable to discharge
+* Samsung, Galaxy Note 7: Not vulnerable   
+  Systems not vulnerable. USB Killer unable to discharge
 
 * Telstra, ZTE T83: Vulnerable  
   Device immediately disabled.
