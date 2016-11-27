@@ -8,7 +8,7 @@ Consumer Devices
 * [Computer peripherals](https://github.com/usbkill/community/wiki/Consumer-Computer-Peripherals)
 
 * [Audio/Video Devices](https://github.com/usbkill/community/wiki/Consumer-Devices---Audio---Visual)
-* [Mobiles Phones](https://github.com/usbkill/community/wiki/Consumer-Devices---Telephones)
+* [Mobile Phones](https://github.com/usbkill/community/wiki/Consumer-Devices---Telephones)
 
 Enterprise Devices
 * [Server Hardware](https://github.com/usbkill/community/wiki/Enterprise-Server-Hardware)
