@@ -6,20 +6,21 @@ _Format as follows:_
 * Brand, Model, Date: Result  
   Extra information
 
-# Testing Results 
-* EPSON, EB-520 Projector: Vulnerable  
-  Device immediately disabled
-
-* Panasonic, SC-PM250GN-S Stero System: Vulnerable  
-  Device immediately disabled
+# Testing Results
 
 * Alpine, CDE-152IPX Head Unit: Vulnerable  
+  Device immediately disabled
+
+* Audi, MMI (Multi Media Interface): Vulnerable  
+  Device immediately disabled 
+
+* EPSON, EB-520 Projector: Vulnerable  
   Device immediately disabled
 
 * Kenwood, KDC Tuner Head Unit: Vulnerable  
   Device immediately disabled
 
-* Audi, MMI (Multi Media Interface): Vulnerable  
+* Panasonic, SC-PM250GN-S Stero System: Vulnerable  
   Device immediately disabled
 
 * Samsung, Smart TV Unknow model: Half-Vulnerable
