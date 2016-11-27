@@ -20,12 +20,17 @@ _Format as follows:_
 * Kenwood, KDC Tuner Head Unit: Vulnerable  
   Device immediately disabled
 
+* Microsoft, Xbox One S: Vulnerable
+  Device immediately disabled; ports continue to deliver power, causing USB killer to repeatedly charge/discharge
+
 * Panasonic, SC-PM250GN-S Stero System: Vulnerable  
   Device immediately disabled
 
-* Samsung, Smart TV Unknow model: Half-Vulnerable
+* Samsung, Smart TV Unknown model: Half-Vulnerable
   Screen black, sound working
 
-* Sony Playstation 4, PS4: Not Vulnerable.
+* Sony, Playstation 4: Not Vulnerable.
   Console is working but USB ports are disabled.
  
+* Sony, Playstation 4 Pro: Vulnerable
+  When used on back port, device is immediately disabled; when used on front port, the port is killed
