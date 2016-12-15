@@ -32,8 +32,11 @@ _Format as follows:_
 * Samsung, Smart TV Unknown model: Half-Vulnerable
   Screen black, sound working
 
-* Sony, Playstation 4: Not Vulnerable.
-  Console is working but USB ports are disabled.
+* Sony, Playstation 4: Not Vulnerable
+  Console is working but USB ports are disabled
+
+* Sony, Playstation 4 Slim: Not Vulnerable
+  Console is working but USB ports are disabled
  
 * Sony, Playstation 4 Pro: Vulnerable
   When used on back port, device is immediately disabled; when used on front port, the port is killed
