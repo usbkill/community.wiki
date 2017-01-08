@@ -15,3 +15,6 @@ _Format as follows:_
 
 * HTC, Shift x9500, 2007: Vulnerable   
   Device immediately disabled, will not restart after test. Also disabled Windows mobile portion of device.
+
+* Acer, Aspire one ZG5, Date: 2016-01-07
+  Completely disabled, unable to turn on. When plugged in, charging circuit appears to still work. On hitting the power button, the power LED comes on, but no fans spin up, screen does not turn on and nothing starts.
