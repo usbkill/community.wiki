@@ -21,3 +21,6 @@ _Format as follows:_
 
 * Lenovo, ThinkPad T510, Date: 2017-01-12: Vulnerable   
   Device immediately disabled
+
+* Dell, Latititude E6420, Date: 2017-02-10: Vulnerable   
+  Device immediately disabled
