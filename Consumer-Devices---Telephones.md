@@ -33,3 +33,6 @@ _Format as follows:_
 
 * Telstra, ZTE T83: Vulnerable  
   Device immediately disabled.
+
+* Sony Xperia M5: Resistant
+  USB Killer failed to kill this device
